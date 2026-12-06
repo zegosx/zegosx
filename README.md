@@ -1,59 +1,31 @@
-# Hi, I'm Christos Zegos 👋
+# Hi, I'm Christos Zegos
 
-## 🛡️ Aspiring Cyber Security Analyst
+### Junior IT Support | Systems & Networking | Cloud & Cybersecurity
 
-Electronics Engineer with hands-on experience in CCTV and alarm systems, currently transitioning into Cyber Security.
+Computer and Electronic Systems Engineering graduate and CompTIA Security+ certified professional. I have hands-on experience installing and troubleshooting CCTV and alarm systems, providing on-site technical support, and assembling a desktop PC from individual components.
 
-Currently studying for the CompTIA Security+ certification and building practical security-focused projects.
+I’m building practical skills through projects in Azure security, Microsoft Entra ID, networking, monitoring, and Raspberry Pi.
 
-## 🚀 Featured Projects
+### Areas of Interest
+- IT Support and Desktop Support
+- Systems and Network Operations
+- Cloud Operations and Azure
+- Cybersecurity and SOC Level 1
 
-### RFID Access Control System
-- Raspberry Pi Pico W
-- MFRC522 RFID Reader
-- SSD1306 OLED Display
-- Access Granted / Denied Logic
-- Python Development
+### Featured Projects
 
-### Secure Cloud Architecture on Microsoft Azure
-- Zero Trust Architecture
-- Microsoft Entra ID
-- MFA & RBAC
-- Azure Firewall
-- Microsoft Defender for Cloud
-- Microsoft Sentinel
+**RFID Access Control System**
+- Built with Raspberry Pi Pico W and an MFRC522 RFID reader
+- Includes access control logic, OLED notifications, and event logging
 
-## 📚 Currently Learning
+**Azure Cloud Security Project**
+- Designed as part of a team project
+- Covered Microsoft Entra ID, MFA, RBAC, network segmentation, Azure Firewall, Microsoft Sentinel, and Log Analytics
+
+### Certifications
 - CompTIA Security+
-- Security Monitoring
-- Incident Response
-- Network Security
-- Threat Detection
 
-## 🛠️ Technologies
-- Git & GitHub
-- Microsoft Azure
-- Raspberry Pi Pico W
-- RFID Systems
-- Networking
-
-## 📫 Connect With Me
-- LinkedIn: www.linkedin.com/in/christos-zegos/
-
-## 🎯 Career Goal
-Seeking opportunities as a Junior Cyber Security Analyst and continuously improving practical cybersecurity skills.
-
-<!--
-**zegosx/zegosx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Developing Skills
+- Windows and IT troubleshooting
+- Networking and security monitoring
+- Incident response and threat detection
